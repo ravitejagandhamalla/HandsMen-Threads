@@ -1,2 +1,2 @@
 Link for the project  Demo Video link:
-https://drive.google.com/file/d/1PYAm4VmVyTHG4Bg-h0yQtrogZowwVzup/view?usp=drivesdk
+[![Documentation](https://img.shields.io/badge/Documentation-4285F4?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/130iF-0yUQpvFeoeJkZk4I04-_Pifn8fdZ8WRQPvnml4/edit?tab=t.0)
